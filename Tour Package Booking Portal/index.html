@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Beyond Borders | Explore The World</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ================= NAVIGATION BAR ================= -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            BEYOND <span>BORDERS.</span>
+            <small>TRAVEL • EXPLORE • DISCOVER</small>
+        </div>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html" class="active">Home</a>
+            </li>
+
+            <li>
+                <a href="packages.html">Packages</a>
+            </li>
+
+            <li>
+                <a href="about.html">About</a>
+            </li>
+
+            <li>
+                <a href="contact.html">Contact</a>
+            </li>
+
+            <!-- Login: Visible before customer login -->
+            <li id="loginLink">
+                <a href="login.html">Login</a>
+            </li>
+
+            <!-- Customer Name: Visible after login -->
+            <li id="welcomeUser" style="display:none;">
+                <a href="#" id="welcomeUserName"></a>
+            </li>
+
+            <!-- My Bookings: Visible after login -->
+            <li id="myBookingsLink" style="display:none;">
+                <a href="my-bookings.html">My Bookings</a>
+            </li>
+
+            <!-- Logout: Visible after login -->
+            <li id="logoutLink" style="display:none;">
+                <a href="#" id="customerLogout">Logout</a>
+            </li>
+
+            <!-- Admin Login -->
+            <li>
+                <a href="admin-login.html">Admin</a>
+            </li>
+
+        </ul>
+
+        <!-- Join Us: Visible before login -->
+        <a href="register.html" class="nav-btn" id="joinUsButton">
+            Join Us
+        </a>
+
+    </nav>
+
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="hero-small">YOUR JOURNEY STARTS HERE</p>
+
+            <h1>
+                The World Is <br>
+                <span>Waiting For You.</span>
+            </h1>
+
+            <p class="hero-description">
+                Discover extraordinary places, experience new cultures
+                and create memories that last a lifetime.
+            </p>
+
+            <a href="packages.html" class="explore-btn">
+                Explore Packages →
+            </a>
+
+        </div>
+
+        <div class="hero-bottom">
+
+            <span>EXPLORE THE UNEXPECTED</span>
+
+            <span>01 — 05</span>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SEARCH SECTION ================= -->
+
+    <section class="search-section">
+
+        <div class="section-heading">
+
+            <p class="small-heading">PLAN YOUR NEXT ADVENTURE</p>
+
+            <h2>Where Would You Like To Go?</h2>
+
+            <p>Find a destination that matches your dreams.</p>
+
+        </div>
+
+        <form action="#" method="get" class="search-form">
+
+            <div class="input-group">
+
+                <label>DESTINATION</label>
+
+                <input type="text"
+                    name="destination"
+                    placeholder="Where do you want to go?">
+
+            </div>
+
+            <div class="input-group">
+
+                <label>YOUR BUDGET</label>
+
+                <input type="number"
+                    name="budget"
+                    placeholder="Enter your budget">
+
+            </div>
+
+            <button type="submit">Find My Trip →</button>
+
+        </form>
+
+    </section>
+
+
+    <!-- ================= TRAVEL QUOTE SECTION ================= -->
+
+    <section class="quote-section">
+
+        <p>MORE THAN JUST A HOLIDAY</p>
+
+        <h2>
+            Collect Moments, <br>
+            Not Just Miles.
+        </h2>
+
+        <a href="packages.html">Start Your Journey →</a>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+
+                <h2>BEYOND <span>BORDERS.</span></h2>
+
+                <p>Discover More. Explore Beyond.</p>
+
+            </div>
+
+            <div class="footer-message">
+
+                <p>Your journey, our responsibility.</p>
+
+                <p>© 2026 Beyond Borders. All Rights Reserved.</p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Register | Beyond Borders</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            BEYOND <span>BORDERS.</span>
+            <small>TRAVEL • EXPLORE • DISCOVER</small>
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="packages.html">Packages</a></li>
+
+        </ul>
+
+        <a href="login.html" class="nav-btn">Login</a>
+
+    </nav>
+
+
+    <!-- REGISTER SECTION -->
+
+    <main class="auth-section">
+
+        <div class="auth-image">
+
+            <div>
+
+                <p>THE WORLD IS YOURS TO EXPLORE</p>
+
+                <h1>Make room<br>for adventure.</h1>
+
+                <span>Discover places. Collect memories.</span>
+
+            </div>
+
+        </div>
+
+
+        <div class="auth-form-container">
+
+            <!-- CONNECTED TO JAVA REGISTER SERVLET -->
+
+           <form class="auth-form"
+      id="registerForm"
+      action="http://127.0.0.1:8081/BeyondBorders/RegisterServlet"
+      method="post">
+
+                <p class="small-heading">JOIN OUR TRAVEL COMMUNITY</p>
+
+                <h2>Create your account</h2>
+
+                <p class="form-description">
+                    Let's make your next trip unforgettable.
+                </p>
+
+
+                <label for="name">Full Name</label>
+
+                <input type="text"
+                       id="name"
+                       name="name"
+                       placeholder="Enter your full name"
+                       required>
+
+
+                <label for="email">Email Address</label>
+
+                <input type="email"
+                       id="email"
+                       name="email"
+                       placeholder="Enter your email"
+                       required>
+
+
+                <label for="phone">Phone Number</label>
+
+                <input type="tel"
+                       id="phone"
+                       name="phone"
+                       placeholder="Enter your phone number"
+                       pattern="[0-9]{10}"
+                       maxlength="10"
+                       required>
+
+
+                <label for="password">Create Password</label>
+
+                <input type="password"
+                       id="password"
+                       name="password"
+                       placeholder="Create a password"
+                       minlength="8"
+                       required>
+
+
+                <button type="submit" class="auth-btn">
+                    Create Account →
+                </button>
+
+
+                <p class="auth-switch">
+
+                    Already have an account?
+
+                    <a href="login.html">Login here</a>
+
+                </p>
+
+
+                <a href="index.html" class="back-home">
+                    ← Back to Home
+                </a>
+
+            </form>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+
+                <h2>BEYOND <span>BORDERS.</span></h2>
+
+                <p>Discover More. Explore Beyond.</p>
+
+            </div>
+
+            <div class="footer-message">
+
+                <p>Your journey, our responsibility.</p>
+
+                <p>© 2026 Beyond Borders. All Rights Reserved.</p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

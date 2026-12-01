@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Beyond Borders</title>
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+<body>
+
+
+<nav class="navbar">
+    <div class="logo">
+        BEYOND <span>BORDERS.</span>
+        <small>TRAVEL • EXPLORE • DISCOVER</small>
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="packages.html">Packages</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <a href="register.html" class="nav-btn">Join Us</a>
+</nav>
+
+<main class="auth-section">
+
+    <div class="auth-image">
+        <div>
+            <p>YOUR NEXT CHAPTER AWAITS</p>
+            <h1>Every journey<br>begins somewhere.</h1>
+            <span>Let yours begin with Beyond Borders.</span>
+        </div>
+    </div>
+
+    <div class="auth-form-container">
+
+     <form class="auth-form"
+      action="http://127.0.0.1:8081/BeyondBorders/LoginServlet"
+      method="post">
+            <p class="small-heading">WELCOME BACK</p>
+            <h2>Login to your account</h2>
+            <p class="form-description">Your next adventure is just a step away.</p>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password"
+                   placeholder="Enter your password" required>
+
+            <button type="submit" class="auth-btn">Login →</button>
+
+            <p class="auth-switch">
+                New to Beyond Borders?
+                <a href="register.html">Create an account</a>
+            </p>
+
+            <a href="index.html" class="back-home">← Back to Home</a>
+
+        </form>
+
+    </div>
+
+</main>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-brand">
+            <h2>BEYOND <span>BORDERS.</span></h2>
+            <p>Discover More. Explore Beyond.</p>
+        </div>
+        <div class="footer-message">
+            <p>Your journey, our responsibility.</p>
+            <p>© 2026 Beyond Borders. All Rights Reserved.</p>
+        </div>
+    </div>
+</footer>
+<script src="script.js"></script>
+
+</body>
+</html>

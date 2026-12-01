@@ -1,0 +1,1578 @@
+
+/* ==============================
+GENERAL STYLING
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: #faf9f6;
+    color: #172b3a;
+}
+
+/* ==============================
+NAVIGATION BAR
+============================== */
+
+.navbar {
+    background-color: #faf9f6;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 6%;
+}
+
+.logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 27px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #172b3a;
+}
+
+.logo span {
+    color: #bd9257;
+}
+
+.logo small {
+    display: block;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 9px;
+    letter-spacing: 3px;
+    margin-top: 3px;
+    color: #777;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 27px;
+}
+
+.nav-links a {
+    color: #263746;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #bd9257;
+}
+
+.nav-btn {
+    background-color: #172b3a;
+    color: white;
+    padding: 12px 23px;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.nav-btn:hover {
+    background-color: #bd9257;
+}
+
+/* ==============================
+HERO SECTION
+============================== */
+
+.hero {
+    width: 100%;
+    height: 600px;
+
+    background-image:
+        linear-gradient(
+            rgba(12, 25, 35, 0.45),
+            rgba(12, 25, 35, 0.45)
+        ),
+        url("images/travel-banner.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    position: relative;
+    color: white;
+}
+
+.hero-content {
+    margin-left: 10%;
+    max-width: 650px;
+}
+
+.hero-small {
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+    color: #e6c99f;
+}
+
+.hero-content h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 75px;
+    font-weight: 500;
+    line-height: 0.95;
+    margin-bottom: 25px;
+}
+
+.hero-content h1 span {
+    color: #e6c99f;
+}
+
+.hero-description {
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 480px;
+    margin-bottom: 30px;
+    color: #f1f1f1;
+}
+
+.explore-btn {
+    display: inline-block;
+    background-color: #bd9257;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.explore-btn:hover {
+    background-color: #a77a42;
+    transform: translateY(-3px);
+}
+
+.hero-bottom {
+    position: absolute;
+    bottom: 25px;
+    left: 6%;
+    right: 6%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #eee;
+}
+
+/* ==============================
+SEARCH SECTION
+============================== */
+
+.search-section {
+    padding: 75px 8%;
+    text-align: center;
+    background-color: #f1eee7;
+}
+
+.section-heading {
+    margin-bottom: 35px;
+}
+
+.small-heading {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #bd9257;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.section-heading h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 43px;
+    font-weight: 600;
+    color: #172b3a;
+    margin-bottom: 10px;
+}
+
+.section-heading > p:last-child {
+    color: #777;
+    font-size: 14px;
+}
+
+.search-form {
+    background-color: white;
+    max-width: 850px;
+    margin: auto;
+    padding: 25px;
+    display: flex;
+    align-items: end;
+    gap: 20px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+}
+
+.input-group {
+    flex: 1;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #bd9257;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    outline: none;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+}
+
+.input-group input:focus {
+    border-color: #bd9257;
+}
+
+.search-form button {
+    padding: 15px 25px;
+    background-color: #172b3a;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.search-form button:hover {
+    background-color: #bd9257;
+}
+
+/* ==============================
+QUOTE SECTION
+============================== */
+
+.quote-section {
+    background-color: #172b3a;
+    color: white;
+    text-align: center;
+    padding: 85px 20px;
+}
+
+.quote-section > p {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #e6c99f;
+    margin-bottom: 20px;
+}
+
+.quote-section h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 55px;
+    font-weight: 500;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.quote-section a {
+    color: #e6c99f;
+    text-decoration: none;
+    font-size: 13px;
+    border-bottom: 1px solid #e6c99f;
+    padding-bottom: 7px;
+}
+
+.quote-section a:hover {
+    color: white;
+}
+
+/* ==============================
+FOOTER
+============================== */
+
+footer {
+    background-color: #101f2b;
+    color: white;
+    padding: 35px 7%;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-brand h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+.footer-brand h2 span {
+    color: #bd9257;
+}
+
+.footer-brand p {
+    font-size: 11px;
+    color: #aaa;
+    margin-top: 8px;
+}
+
+.footer-message {
+    text-align: right;
+}
+
+.footer-message p {
+    font-size: 12px;
+    color: #aaa;
+    margin-bottom: 8px;
+}
+
+/* ==============================
+RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 60px;
+    }
+
+    .search-form {
+        flex-wrap: wrap;
+    }
+
+    .input-group {
+        min-width: 200px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+    }
+
+    .hero {
+        height: 480px;
+        background-position: center;
+    }
+
+    .hero-content {
+        margin: 0 7%;
+    }
+
+    .hero-content h1 {
+        font-size: 48px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+    }
+
+    .hero-bottom {
+        font-size: 8px;
+    }
+
+    .search-section {
+        padding: 55px 20px;
+    }
+
+    .section-heading h2 {
+        font-size: 35px;
+    }
+
+    .search-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .input-group {
+        width: 100%;
+    }
+
+    .search-form button {
+        width: 100%;
+    }
+
+    .quote-section h2 {
+        font-size: 42px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-message {
+        text-align: center;
+    }
+}
+
+/* ==============================
+INNER PAGE BANNERS
+============================== */
+
+.page-banner {
+    min-height: 300px;
+    padding: 70px 20px;
+    background-color: #172b3a;
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.page-banner > p {
+    color: #e6c99f;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 18px;
+}
+
+.page-banner h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 58px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.page-banner span {
+    color: #ddd;
+    font-size: 14px;
+}
+
+/* ==============================
+PACKAGES PAGE
+============================== */
+
+.packages-section {
+    padding: 75px 7%;
+    background-color: #faf9f6;
+}
+
+.packages-section .section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.packages-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.package-card {
+    background-color: white;
+    border: 1px solid #eee9e0;
+    transition: 0.3s;
+}
+
+.package-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.package-card > img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.package-content {
+    padding: 25px;
+}
+
+.package-content h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 29px;
+    color: #172b3a;
+    margin-bottom: 10px;
+}
+
+.package-content > p:not(.small-heading) {
+    font-size: 13px;
+    color: #777;
+    line-height: 1.8;
+    min-height: 47px;
+}
+
+.package-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 20px 0;
+    margin-top: 10px;
+    border-top: 1px solid #eee9e0;
+}
+
+.package-details span {
+    font-size: 11px;
+    color: #777;
+}
+
+.package-details strong {
+    color: #bd9257;
+    font-size: 17px;
+}
+
+.package-btn {
+    display: block;
+    background-color: #172b3a;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    padding: 13px;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.package-btn:hover {
+    background-color: #bd9257;
+}
+
+.price-note {
+    text-align: center;
+    font-size: 12px;
+    color: #777;
+    margin-top: 35px;
+    line-height: 1.7;
+}
+
+/* ==============================
+LOGIN AND REGISTER PAGES
+============================== */
+
+.auth-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 650px;
+    background-color: #faf9f6;
+}
+
+/* LOGIN IMAGE UPDATED */
+
+.auth-image {
+    min-height: 600px;
+    padding: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-image:
+        linear-gradient(
+            rgba(15, 35, 48, 0.65),
+            rgba(15, 35, 48, 0.65)
+        ),
+        url("images/login.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+}
+
+.auth-image > div {
+    max-width: 450px;
+}
+
+.auth-image p {
+    color: #e6c99f;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+.auth-image h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 56px;
+    font-weight: 500;
+    line-height: 1.05;
+    margin-bottom: 20px;
+}
+
+.auth-image span {
+    color: #eee;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.auth-form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 55px 35px;
+}
+
+.auth-form {
+    width: 100%;
+    max-width: 400px;
+}
+
+.auth-form h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 38px;
+    font-weight: 600;
+    color: #172b3a;
+    margin-bottom: 10px;
+}
+
+.form-description {
+    font-size: 13px;
+    color: #777;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.auth-form label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #263746;
+    margin-bottom: 8px;
+}
+
+.auth-form input {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd7cc;
+    background-color: white;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    outline: none;
+}
+
+.auth-form input:focus {
+    border-color: #bd9257;
+}
+
+.auth-btn {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background-color: #172b3a;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.auth-btn:hover {
+    background-color: #bd9257;
+}
+
+.auth-switch {
+    text-align: center;
+    font-size: 12px;
+    color: #777;
+    margin-top: 25px;
+    line-height: 1.8;
+}
+
+.auth-switch a {
+    color: #bd9257;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.back-home {
+    display: block;
+    text-align: center;
+    margin-top: 22px;
+    color: #172b3a;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.back-home:hover {
+    color: #bd9257;
+}
+
+/* ==============================
+RESPONSIVE INNER PAGES
+============================== */
+
+@media (max-width: 900px) {
+
+    .packages-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .auth-section {
+        grid-template-columns: 1fr;
+    }
+
+    .auth-image {
+        min-height: 350px;
+    }
+
+    .auth-image h1 {
+        font-size: 45px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .page-banner {
+        min-height: 250px;
+        padding: 45px 20px;
+    }
+
+    .page-banner h1 {
+        font-size: 42px;
+    }
+
+    .page-banner span {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .packages-section {
+        padding: 50px 20px;
+    }
+
+    .packages-container {
+        grid-template-columns: 1fr;
+    }
+
+    .package-card > img {
+        height: 230px;
+    }
+
+    .auth-image {
+        min-height: 300px;
+        padding: 35px 25px;
+    }
+
+    .auth-image h1 {
+        font-size: 42px;
+    }
+
+    .auth-form-container {
+        padding: 45px 25px;
+    }
+
+    .auth-form h2 {
+        font-size: 33px;
+    }
+}
+
+/* ==============================
+ABOUT PAGE
+============================== */
+
+.about-intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    padding: 85px 8%;
+    background-color: #faf9f6;
+}
+
+/* ABOUT IMAGE UPDATED */
+
+.about-image {
+    width: 100%;
+    height: 430px;
+
+    background-image: url("images/about.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Keep existing HTML image element but hide it.
+   The About image is displayed using the background above. */
+
+.about-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+}
+
+.about-content h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 45px;
+    font-weight: 600;
+    line-height: 1.1;
+    color: #172b3a;
+    margin-bottom: 25px;
+}
+
+.about-content > p:not(.small-heading) {
+    font-size: 13px;
+    color: #777;
+    line-height: 1.9;
+    margin-bottom: 17px;
+}
+
+.about-btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 14px 24px;
+    background-color: #172b3a;
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.about-btn:hover {
+    background-color: #bd9257;
+}
+
+/* Mission and Vision */
+
+.mission-section {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    padding: 70px 8%;
+    background-color: #f1eee7;
+}
+
+.mission-card {
+    padding: 30px;
+    background-color: #faf9f6;
+    border-bottom: 3px solid #bd9257;
+}
+
+.mission-number {
+    color: #bd9257;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.mission-card h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    margin: 18px 0 12px;
+    color: #172b3a;
+}
+
+.mission-card p {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* Why Choose Us */
+
+.why-us {
+    padding: 80px 8%;
+    background-color: #faf9f6;
+}
+
+.why-us .section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.why-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.why-card {
+    text-align: center;
+    padding: 35px 25px;
+    border: 1px solid #e8e1d5;
+    transition: 0.3s;
+}
+
+.why-card:hover {
+    transform: translateY(-5px);
+    border-color: #bd9257;
+}
+
+.why-card > span {
+    color: #bd9257;
+    font-size: 32px;
+}
+
+.why-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+    color: #172b3a;
+    margin: 15px 0;
+}
+
+.why-card p {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* About Call to Action */
+
+.about-cta {
+    text-align: center;
+    padding: 75px 20px;
+    background-color: #172b3a;
+    color: white;
+}
+
+.about-cta > p {
+    color: #e6c99f;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.about-cta h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 45px;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.about-cta a {
+    display: inline-block;
+    color: #e6c99f;
+    text-decoration: none;
+    font-size: 13px;
+    border-bottom: 1px solid #e6c99f;
+    padding-bottom: 8px;
+}
+
+/* ==============================
+CONTACT PAGE
+============================== */
+
+.contact-section {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 60px;
+    padding: 80px 8%;
+    background-color: #faf9f6;
+}
+
+.contact-info h2,
+.contact-form h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px;
+    font-weight: 600;
+    line-height: 1.1;
+    color: #172b3a;
+    margin-bottom: 20px;
+}
+
+.contact-description {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.contact-detail {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.contact-icon {
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f1eee7;
+    color: #bd9257;
+    font-size: 22px;
+}
+
+.contact-detail h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 23px;
+    color: #172b3a;
+    margin-bottom: 4px;
+}
+
+.contact-detail p {
+    color: #777;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.contact-note {
+    border-left: 3px solid #bd9257;
+    padding: 15px 20px;
+    margin-top: 35px;
+    background-color: #f1eee7;
+}
+
+.contact-note p {
+    color: #172b3a;
+    font-size: 10px;
+    line-height: 1.8;
+    letter-spacing: 1px;
+}
+
+/* Contact Form */
+
+.contact-form-container {
+    background-color: white;
+    padding: 35px;
+    box-shadow: 0 5px 30px rgba(0, 0, 0, 0.05);
+}
+
+.contact-form h2 {
+    margin-bottom: 30px;
+}
+
+.contact-input-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.contact-field {
+    margin-bottom: 22px;
+}
+
+.contact-field label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #263746;
+    margin-bottom: 9px;
+}
+
+.contact-field input,
+.contact-field select,
+.contact-field textarea {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd7cc;
+    background-color: #fff;
+    color: #172b3a;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    outline: none;
+}
+
+.contact-field input:focus,
+.contact-field select:focus,
+.contact-field textarea:focus {
+    border-color: #bd9257;
+}
+
+.contact-field textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.contact-submit {
+    width: 100%;
+    padding: 15px;
+    background-color: #172b3a;
+    color: white;
+    border: none;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-submit:hover {
+    background-color: #bd9257;
+}
+
+/* Contact Closing Section */
+
+.contact-bottom {
+    padding: 60px 20px;
+    background-color: #f1eee7;
+    text-align: center;
+}
+
+.contact-bottom > p {
+    color: #bd9257;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.contact-bottom h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 43px;
+    color: #172b3a;
+    margin-bottom: 20px;
+}
+
+.contact-bottom a {
+    color: #172b3a;
+    font-size: 12px;
+    text-decoration: none;
+    border-bottom: 1px solid #bd9257;
+    padding-bottom: 7px;
+}
+
+/* ==============================
+ABOUT AND CONTACT RESPONSIVE
+============================== */
+
+@media (max-width: 900px) {
+
+    .about-intro {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .about-image {
+        height: 350px;
+    }
+
+    .mission-section,
+    .why-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-section {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .about-intro {
+        padding: 50px 22px;
+    }
+
+    .about-content h2 {
+        font-size: 36px;
+    }
+
+    .about-image {
+        height: 260px;
+    }
+
+    .mission-section,
+    .why-us {
+        padding: 45px 22px;
+    }
+
+    .about-cta h2,
+    .contact-bottom h2 {
+        font-size: 35px;
+    }
+
+    .contact-section {
+        padding: 50px 20px;
+    }
+
+    .contact-info h2,
+    .contact-form h2 {
+        font-size: 35px;
+    }
+
+    .contact-form-container {
+        padding: 23px;
+    }
+
+    .contact-input-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+}
+
+/* ==============================
+JAVASCRIPT NAVIGATION
+============================== */
+
+.nav-links a.active {
+    color: #bd9257;
+}
+
+/* Mobile Menu Button */
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 25px;
+    color: #172b3a;
+    cursor: pointer;
+}
+
+/* Mobile Navigation */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        position: relative;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #fffaf2;
+        padding: 20px;
+        z-index: 1000;
+    }
+
+    .nav-links.show-menu {
+        display: flex;
+    }
+}
+
+/* ==============================
+PACKAGE DETAILS PAGE
+============================== */
+
+.package-detail-section {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: start;
+}
+
+.package-detail-image img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.package-detail-content h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    color: #172b3a;
+    margin-bottom: 15px;
+}
+
+.package-detail-content h2 {
+    font-family: 'Cormorant Garamond', serif;
+    color: #172b3a;
+    margin-top: 30px;
+}
+
+.package-detail-content p {
+    line-height: 1.8;
+}
+
+.detail-info {
+    display: flex;
+    gap: 50px;
+    margin: 30px 0;
+    padding: 20px;
+    background: #fffaf2;
+}
+
+.detail-info h3 {
+    color: #bd9257;
+}
+
+.detail-info p {
+    font-weight: 600;
+    color: #172b3a;
+}
+
+.package-detail-content ul {
+    padding-left: 22px;
+    line-height: 2;
+}
+
+.package-detail-content li {
+    color: #555;
+}
+
+@media (max-width: 768px) {
+
+    .package-detail-section {
+        grid-template-columns: 1fr;
+        padding: 20px;
+        gap: 25px;
+    }
+
+    .package-detail-image img {
+        height: 280px;
+    }
+
+    .package-detail-content h1 {
+        font-size: 36px;
+    }
+
+    .detail-info {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+}
+/* ==============================
+BOOKING PAGE
+============================== */
+
+.booking-section {
+    padding: 75px 8%;
+    background-color: #faf9f6;
+}
+
+.booking-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.booking-heading h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 43px;
+    color: #172b3a;
+    margin-bottom: 12px;
+}
+
+.booking-heading > p:last-child {
+    font-size: 13px;
+    color: #777;
+}
+
+.booking-container {
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    gap: 45px;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.booking-form {
+    background-color: white;
+    padding: 40px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
+}
+
+.booking-form h2,
+.booking-info h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 35px;
+    color: #172b3a;
+    margin-bottom: 10px;
+}
+
+.form-description {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 30px;
+    line-height: 1.7;
+}
+
+.booking-input-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.booking-field {
+    margin-bottom: 22px;
+}
+
+.booking-field label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #263746;
+    margin-bottom: 9px;
+}
+
+.booking-field input,
+.booking-field select,
+.booking-field textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd7cc;
+    background-color: white;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    outline: none;
+    color: #172b3a;
+}
+
+.booking-field input:focus,
+.booking-field select:focus,
+.booking-field textarea:focus {
+    border-color: #bd9257;
+}
+
+.booking-field textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.booking-submit {
+    width: 100%;
+    padding: 15px;
+    background-color: #172b3a;
+    color: white;
+    border: none;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.booking-submit:hover {
+    background-color: #bd9257;
+}
+
+.booking-info {
+    background-color: #172b3a;
+    color: white;
+    padding: 40px 30px;
+}
+
+.booking-info h2 {
+    color: white;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.booking-info > p:not(.small-heading) {
+    color: #ddd;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.booking-benefit {
+    border-top: 1px solid rgba(255,255,255,0.2);
+    padding: 22px 0;
+}
+
+.booking-benefit h3 {
+    color: #e6c99f;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.booking-benefit p {
+    color: #ddd;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* BOOKING RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .booking-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .booking-section {
+        padding: 50px 20px;
+    }
+
+    .booking-heading h2 {
+        font-size: 35px;
+    }
+
+    .booking-input-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .booking-form {
+        padding: 25px;
+    }
+
+    .booking-info {
+        padding: 30px 25px;
+    }
+
+}
+/* UPDATED NAVIGATION */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    font-size: 13px;
+}
+
+/* RESPONSIVE NAVIGATION */
+
+@media (max-width: 1100px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+}

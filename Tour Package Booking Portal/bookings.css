@@ -1,0 +1,405 @@
+/* ==========================================
+   BEYOND BORDERS - BOOKING SUCCESS PAGE
+========================================== */
+
+
+/* SUCCESS SECTION */
+
+.success-section {
+
+    min-height: 75vh;
+
+    padding: 80px 20px;
+
+    background-color: #faf9f6;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+}
+
+
+/* SUCCESS CARD */
+
+.success-card {
+
+    background-color: #ffffff;
+
+    width: 100%;
+
+    max-width: 750px;
+
+    padding: 60px 55px;
+
+    text-align: center;
+
+    border: 1px solid #eee8df;
+
+    box-shadow: 0 10px 40px rgba(23, 43, 58, 0.08);
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+
+/* GOLDEN TOP BORDER */
+
+.success-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+
+    left: 0;
+
+    width: 100%;
+
+    height: 5px;
+
+    background-color: #bd9257;
+
+}
+
+
+/* SUCCESS ICON */
+
+.success-icon {
+
+    width: 85px;
+
+    height: 85px;
+
+    background-color: #e8f3e9;
+
+    color: #39834b;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 42px;
+
+    margin: 0 auto 25px;
+
+    border: 5px solid #f4f8f3;
+
+}
+
+
+/* SMALL HEADING */
+
+.success-card .small-heading {
+
+    color: #bd9257;
+
+    font-size: 11px;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 15px;
+
+    font-weight: 600;
+
+}
+
+
+/* MAIN HEADING */
+
+.success-card h1 {
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 48px;
+
+    font-weight: 600;
+
+    color: #172b3a;
+
+    margin-bottom: 18px;
+
+    line-height: 1.2;
+
+}
+
+
+/* DESCRIPTION */
+
+.success-message {
+
+    color: #777;
+
+    font-size: 14px;
+
+    line-height: 1.9;
+
+    max-width: 510px;
+
+    margin: 0 auto 35px;
+
+}
+
+
+/* BOOKING DETAILS */
+
+.success-details {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    background-color: #faf9f6;
+
+    padding: 30px 20px;
+
+    margin-bottom: 22px;
+
+    gap: 20px;
+
+    border: 1px solid #eee8df;
+
+}
+
+
+/* EACH DETAIL */
+
+.success-detail-item {
+
+    padding: 10px;
+
+}
+
+
+/* DETAIL LABEL */
+
+.success-details span {
+
+    font-size: 11px;
+
+    color: #888;
+
+    letter-spacing: 1px;
+
+    text-transform: uppercase;
+
+}
+
+
+/* DETAIL VALUE */
+
+.success-details h3 {
+
+    color: #172b3a;
+
+    font-size: 20px;
+
+    margin-top: 12px;
+
+    font-weight: 600;
+
+}
+
+
+/* CONFIRMED STATUS */
+
+.success-details .confirmed-status {
+
+    color: #39834b;
+
+}
+
+
+/* NOTE */
+
+.success-note {
+
+    color: #999;
+
+    font-size: 12px;
+
+    margin-bottom: 30px;
+
+}
+
+
+/* BUTTON CONTAINER */
+
+.success-buttons {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+
+}
+
+
+/* COMMON BUTTON STYLING */
+
+.success-primary,
+.success-secondary {
+
+    display: inline-block;
+
+    padding: 15px 25px;
+
+    text-decoration: none;
+
+    font-size: 12px;
+
+    font-weight: 500;
+
+    letter-spacing: 0.5px;
+
+    transition: all 0.3s ease;
+
+}
+
+
+/* PRIMARY BUTTON */
+
+.success-primary {
+
+    background-color: #172b3a;
+
+    color: white;
+
+    border: 1px solid #172b3a;
+
+}
+
+
+.success-primary:hover {
+
+    background-color: #bd9257;
+
+    border-color: #bd9257;
+
+    transform: translateY(-3px);
+
+}
+
+
+/* SECONDARY BUTTON */
+
+.success-secondary {
+
+    background-color: transparent;
+
+    border: 1px solid #bd9257;
+
+    color: #172b3a;
+
+}
+
+
+.success-secondary:hover {
+
+    background-color: #bd9257;
+
+    color: white;
+
+    transform: translateY(-3px);
+
+}
+
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+
+@media (max-width: 768px) {
+
+    .success-section {
+
+        padding: 55px 20px;
+
+    }
+
+    .success-card {
+
+        padding: 45px 30px;
+
+    }
+
+    .success-card h1 {
+
+        font-size: 40px;
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .success-card {
+
+        padding: 40px 20px;
+
+    }
+
+    .success-card h1 {
+
+        font-size: 34px;
+
+    }
+
+    .success-message {
+
+        font-size: 13px;
+
+    }
+
+    .success-details {
+
+        grid-template-columns: 1fr;
+
+        gap: 10px;
+
+    }
+
+    .success-detail-item {
+
+        padding: 15px;
+
+        border-bottom: 1px solid #eee8df;
+
+    }
+
+    .success-detail-item:last-child {
+
+        border-bottom: none;
+
+    }
+
+    .success-buttons {
+
+        flex-direction: column;
+
+    }
+
+    .success-primary,
+    .success-secondary {
+
+        width: 100%;
+
+        text-align: center;
+
+    }
+
+}

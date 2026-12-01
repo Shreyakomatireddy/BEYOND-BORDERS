@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Bookings | Beyond Borders</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./extra.css">
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <h2>Beyond Borders</h2>
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">Home</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="my-bookings.html" class="active">My Bookings</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="admin-login.html">Admin</a></li>
+
+        </ul>
+
+        <a href="register.html" class="nav-btn">Join Us</a>
+
+    </nav>
+
+
+    <!-- MY BOOKINGS SECTION -->
+
+    <section class="my-bookings-section">
+
+        <div class="my-bookings-header">
+
+            <div>
+
+                <p class="small-heading">YOUR TRAVEL JOURNEY</p>
+
+                <h2>My Bookings</h2>
+
+                <p>
+                    Keep track of your upcoming adventures and explore
+                    the details of your travel reservations.
+                </p>
+
+            </div>
+
+            <a href="packages.html" class="booking-explore-btn">
+                Explore Packages
+            </a>
+
+        </div>
+
+
+        <!-- BOOKINGS WILL BE DISPLAYED HERE -->
+
+        <div id="bookingList"></div>
+
+
+        <!-- EMPTY BOOKINGS MESSAGE -->
+
+        <div class="empty-bookings" style="display: none;">
+
+            <div class="empty-bookings-icon">✈</div>
+
+            <h2>No Bookings Yet!</h2>
+
+            <p>
+                You haven't booked any trips yet.
+                Start exploring and plan your next adventure with us.
+            </p>
+
+            <a href="packages.html" class="empty-bookings-btn">
+                Explore Packages
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <h2>Beyond Borders</h2>
+
+        <p>Discover More. Explore Beyond.</p>
+
+        <p>© 2026 Beyond Borders. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+    <script src="booking.js"></script>
+
+</body>
+
+</html>

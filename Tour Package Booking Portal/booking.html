@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book Your Trip | Beyond Borders</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            BEYOND <span>BORDERS</span>
+            <small>DISCOVER MORE. EXPLORE BEYOND.</small>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+
+        <a href="packages.html" class="nav-btn">Explore Trips</a>
+
+    </nav>
+
+
+    <!-- PAGE BANNER -->
+
+    <section class="page-banner">
+
+        <p>YOUR JOURNEY STARTS HERE</p>
+
+        <h1>Book Your Adventure</h1>
+
+        <span>Complete your details and get ready to explore the world.</span>
+
+    </section>
+
+
+    <!-- BOOKING SECTION -->
+
+    <section class="booking-section">
+
+        <div class="booking-heading">
+
+            <p class="small-heading">PLAN YOUR JOURNEY</p>
+
+            <h2>Let's Make Your Trip Memorable</h2>
+
+            <p>Fill in the details below to reserve your dream vacation.</p>
+
+        </div>
+
+
+        <div class="booking-container">
+
+            <!-- BOOKING FORM -->
+
+            <form class="booking-form" id="bookingForm">
+
+                <h2>Travel Details</h2>
+
+                <p class="form-description">
+                    Please provide your information to continue with your booking.
+                </p>
+
+
+                <!-- NAME AND EMAIL -->
+
+                <div class="booking-input-row">
+
+                    <div class="booking-field">
+
+                        <label for="fullName">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="fullName"
+                            name="fullName"
+                            placeholder="Enter your full name"
+                            required>
+
+                    </div>
+
+
+                    <div class="booking-field">
+
+                        <label for="email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            required>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PHONE AND DESTINATION -->
+
+                <div class="booking-input-row">
+
+                    <div class="booking-field">
+
+                        <label for="phone">Phone Number</label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="Enter your phone number"
+                            pattern="[0-9]{10}"
+                            maxlength="10"
+                            required>
+
+                    </div>
+
+
+                    <div class="booking-field">
+
+                        <label for="destination">Select Destination</label>
+
+                        <select name="destination" id="destination" required>
+
+                            <option value="">Choose Destination</option>
+
+                            <option value="Goa">Goa</option>
+                            <option value="Kerala">Kerala</option>
+                            <option value="Manali">Manali</option>
+                            <option value="Dubai">Dubai</option>
+                            <option value="Bali">Bali</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TRAVEL DATE AND TRAVELLERS -->
+
+                <div class="booking-input-row">
+
+                    <div class="booking-field">
+
+                        <label for="travelDate">Travel Date</label>
+
+                        <input
+                            type="date"
+                            name="travelDate"
+                            id="travelDate"
+                            required>
+
+                    </div>
+
+
+                    <div class="booking-field">
+
+                        <label for="travellers">Number of Travellers</label>
+
+                        <select name="travellers" id="travellers" required>
+
+                            <option value="">Select Travellers</option>
+
+                            <option value="1">1 Person</option>
+                            <option value="2">2 People</option>
+                            <option value="3">3 People</option>
+                            <option value="4">4 People</option>
+                            <option value="5">5 People</option>
+                            <option value="6">6 People</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SPECIAL REQUESTS -->
+
+                <div class="booking-field">
+
+                    <label for="requests">Special Requests</label>
+
+                    <textarea
+                        name="requests"
+                        id="requests"
+                        placeholder="Any special requirements? (Optional)"></textarea>
+
+                </div>
+
+
+                <!-- SUBMIT BUTTON -->
+
+                <button type="submit" class="booking-submit">
+                    Confirm Booking
+                </button>
+
+            </form>
+
+
+            <!-- BOOKING INFORMATION -->
+
+            <div class="booking-info">
+
+                <p class="small-heading">BEYOND BORDERS</p>
+
+                <h2>Your Next Adventure Awaits</h2>
+
+                <p>
+                    Every journey begins with a single step.
+                    Let us take care of the details while you
+                    create memories that last forever.
+                </p>
+
+
+                <div class="booking-benefit">
+
+                    <h3>✦ Carefully Planned Trips</h3>
+
+                    <p>
+                        Enjoy thoughtfully designed travel experiences.
+                    </p>
+
+                </div>
+
+
+                <div class="booking-benefit">
+
+                    <h3>✦ Hassle-Free Booking</h3>
+
+                    <p>
+                        A simple and convenient booking experience.
+                    </p>
+
+                </div>
+
+
+                <div class="booking-benefit">
+
+                    <h3>✦ Memorable Experiences</h3>
+
+                    <p>
+                        Discover beautiful destinations and new adventures.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+
+                <h2>BEYOND <span>BORDERS</span></h2>
+
+                <p>Discover More. Explore Beyond.</p>
+
+            </div>
+
+
+            <div class="footer-message">
+
+                <p>Travel beyond boundaries.</p>
+
+                <p>© 2026 Beyond Borders. All Rights Reserved.</p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+    <script src="booking.js"></script>
+
+</body>
+
+</html>

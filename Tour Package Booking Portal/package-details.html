@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Package Details | Beyond Borders</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <div class="logo">
+            BEYOND <span>BORDERS.</span>
+            <small>TRAVEL • EXPLORE • DISCOVER</small>
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">Home</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+
+            <li id="loginLink">
+                <a href="login.html">Login</a>
+            </li>
+
+            <li id="welcomeUser" style="display:none;">
+                <a href="#" id="welcomeUserName"></a>
+            </li>
+
+            <li id="myBookingsLink" style="display:none;">
+                <a href="my-bookings.html">My Bookings</a>
+            </li>
+
+            <li id="logoutLink" style="display:none;">
+                <a href="#" id="customerLogout">Logout</a>
+            </li>
+
+        </ul>
+
+        <a href="register.html" class="nav-btn" id="joinUsButton">
+            Join Us
+        </a>
+
+    </nav>
+
+
+    <!-- PACKAGE DETAILS -->
+    <section class="package-detail-section">
+
+        <div class="package-detail-image">
+
+            <img id="detailImage" src="" alt="Tour destination">
+
+        </div>
+
+
+        <div class="package-detail-content">
+
+            <p class="small-heading">
+                EXPLORE YOUR NEXT ADVENTURE
+            </p>
+
+            <h1 id="detailName">Package Name</h1>
+
+            <p id="detailDescription"></p>
+
+
+            <div class="detail-info">
+
+                <div>
+                    <h3>Duration</h3>
+                    <p id="detailDuration"></p>
+                </div>
+
+                <div>
+                    <h3>Price</h3>
+                    <p id="detailPrice"></p>
+                </div>
+
+            </div>
+
+
+            <h2>Package Highlights</h2>
+
+            <ul id="detailHighlights"></ul>
+
+
+            <h2>What's Included?</h2>
+
+            <ul id="detailIncludes"></ul>
+
+
+            <!-- UPDATED BOOKING LINK -->
+            <a href="booking.html" class="package-btn" id="bookPackage">
+                Book This Package →
+            </a>
+
+            <br><br>
+
+            <a href="packages.html" class="back-home">
+                ← Back to Packages
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+
+                <h2>BEYOND <span>BORDERS.</span></h2>
+
+                <p>Discover More. Explore Beyond.</p>
+
+            </div>
+
+
+            <div class="footer-message">
+
+                <p>Your journey, our responsibility.</p>
+
+                <p>© 2026 Beyond Borders. All Rights Reserved.</p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
